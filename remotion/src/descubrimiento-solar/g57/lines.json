@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "sp": "D",
+  "text": "Este mes me llegaron cuatrocientas consultas y cerré tres instalaciones.",
+  "start": 0.35,
+  "end": 4.523
+ },
+ {
+  "i": 1,
+  "sp": "P",
+  "text": "Eso no es un embudo. Es una canilla abierta con tu logo.",
+  "start": 4.803,
+  "end": 8.345
+ },
+ {
+  "i": 2,
+  "sp": "P",
+  "text": "Un embudo de verdad tiene seis niveles, y todos llevan a un solo momento: cuando el cliente entiende que lo caro es seguir pagándole a la distribuidora.",
+  "start": 8.725,
+  "end": 17.317
+ },
+ {
+  "i": 3,
+  "sp": "D",
+  "text": "¿Y el nivel uno?",
+  "start": 17.597,
+  "end": 18.541
+ },
+ {
+  "i": 4,
+  "sp": "P",
+  "text": "Anuncios que nombran la situación exacta de tu cliente: el negocio que paga mucho de luz, la casa con cortes. Y no van a tu Instagram: van a una página de conversión.",
+  "start": 18.821,
+  "end": 28.353
+ },
+ {
+  "i": 5,
+  "sp": "D",
+  "text": "¿Y qué tiene esa página?",
+  "start": 28.633,
+  "end": 30.111
+ },
+ {
+  "i": 6,
+  "sp": "P",
+  "text": "Nivel dos. Cuatro preguntas: qué le pasa con la luz, cuánto paga, si tiene techo y si acepta una visita. Cada respuesta filtra al curioso, y al final ve cuánta plata pierde por año.",
+  "start": 30.391,
+  "end": 42.675
+ },
+ {
+  "i": 7,
+  "sp": "D",
+  "text": "¿Y ahí lo llamo yo?",
+  "start": 42.955,
+  "end": 44.037
+ },
+ {
+  "i": 8,
+  "sp": "P",
+  "text": "No: nivel tres, antes de la auditoría. Ni bien completa la página, un agente de IA le escribe, le pide la factura de luz y, si no es baja, le agenda la auditoría solar. Si no agenda o falta, le hace seguimiento y le ofrece dos horarios nuevos. Y antes le manda recordatorios, videos de clientes y las preguntas frecuentes, para que se presente con las dudas resueltas.",
+  "start": 44.317,
+  "end": 65.713
+ },
+ {
+  "i": 9,
+  "sp": "D",
+  "text": "¿Y en la auditoría le paso el precio?",
+  "start": 65.993,
+  "end": 68.112
+ },
+ {
+  "i": 10,
+  "sp": "P",
+  "text": "Nivel cuatro, la auditoría, el más importante. Primero descubres por qué agendó. Revisas su techo y cambias la percepción: con su factura en pantalla, le muestras que lo caro es seguir pagándole a la distribuidora. Recién ahí le das el número, y termina con la visita agendada.",
+  "start": 68.392,
+  "end": 84.905
+ },
+ {
+  "i": 11,
+  "sp": "D",
+  "text": "¿Y la visita?",
+  "start": 85.185,
+  "end": 86.005
+ },
+ {
+  "i": 12,
+  "sp": "P",
+  "text": "Nivel cinco. La visita confirma lo que ya vio: se mide el techo y se firma. El que no firma no se suelta: seguimientos con sus propias palabras hasta que diga sí o no, y después, reactivación.",
+  "start": 86.285,
+  "end": 98.438
+ },
+ {
+  "i": 13,
+  "sp": "D",
+  "text": "¿Y el último?",
+  "start": 98.718,
+  "end": 99.479
+ },
+ {
+  "i": 14,
+  "sp": "P",
+  "text": "Nivel seis, el panel. Cada auditoría queda grabada y analizada en tu CRM: objeciones, preguntas y qué anuncio trajo a los que firmaron. El CRM le avisa a Meta quiénes pagaron la instalación, para que busque más gente como ellos. Las objeciones y las preguntas se responden en los anuncios, los ángulos ganadores se vuelven anuncios nuevos, y todo vuelve al nivel uno.",
+  "start": 99.759,
+  "end": 121.177
+ },
+ {
+  "i": 15,
+  "sp": "D",
+  "text": "O sea que mis anuncios nunca fueron el problema.",
+  "start": 121.457,
+  "end": 124.428
+ },
+ {
+  "i": 16,
+  "sp": "P",
+  "text": "Tus anuncios estaban bien. Dejabas a la gente sola en el medio y no escuchabas lo que te decía.",
+  "start": 124.708,
+  "end": 129.973
+ },
+ {
+  "i": 17,
+  "sp": "P",
+  "text": "Comenta EMBUDO y te mando el mapa completo: cada pregunta de la página, cada mensaje y cada recordatorio, de la factura a la firma.",
+  "start": 130.353,
+  "end": 138.141
+ }
+]
